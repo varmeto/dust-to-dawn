@@ -1,0 +1,44 @@
+[project]
+name = "dust-to-dawn"
+version = "0.1.0"
+description = "Dust to Dawn: particle countdown pages from your own images — cut-out, silhouette, morphing particles, single-file export, CLI and MCP."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE", "OUTPUT-EXCEPTION.md", "THIRD_PARTY.md", "web/fonts/OFL-*.txt", "web/vendor/LICENSE-*.txt"]
+authors = [{ name = "varmeto" }]
+keywords = ["countdown", "particles", "webgl", "new-year", "silhouette", "rembg", "mcp"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Environment :: Web Environment",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: JavaScript",
+  "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+  "pillow>=10",
+  "numpy>=1.26",
+  "scipy>=1.11",
+]
+
+[project.urls]
+Homepage = "https://github.com/varmeto/dust-to-dawn"
+Repository = "https://github.com/varmeto/dust-to-dawn"
+Issues = "https://github.com/varmeto/dust-to-dawn/issues"
+Changelog = "https://github.com/varmeto/dust-to-dawn/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+photo = ["rembg[cpu]>=2.0.60", "numba>=0.61"]
+mcp = ["mcp>=2"]
+all = ["rembg[cpu]>=2.0.60", "numba>=0.61", "mcp>=2"]
+
+[project.scripts]
+dtd = "dust_to_dawn.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["dust_to_dawn"]

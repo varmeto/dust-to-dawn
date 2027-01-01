@@ -1,0 +1,101 @@
+{
+  "title": "Countdown",
+  "lang": "zh-CN",
+  "targets": [
+    {
+      "label": "东京",
+      "time": "2027-01-01T00:00",
+      "timezone": "Asia/Tokyo"
+    },
+    {
+      "label": "纽约",
+      "time": "2027-01-01T00:00",
+      "timezone": "America/New_York"
+    }
+  ],
+  "finale": "2027",
+  "afterTexts": [],
+  "shapes": {
+    "ornament": {
+      "file": "shapes/ornament.png",
+      "fill": "silhouette"
+    },
+    "house": {
+      "file": "shapes/house.png",
+      "fill": "silhouette"
+    },
+    "hopper": {
+      "file": "shapes/hopper.png",
+      "fill": "silhouette"
+    }
+  },
+  "sequence": [
+    {
+      "shape": "star",
+      "transition": "bloom",
+      "mood": "fog"
+    },
+    {
+      "shape": "tree",
+      "transition": "grow",
+      "mood": "fog"
+    },
+    {
+      "shape": "gift",
+      "transition": "rain",
+      "mood": "fog",
+      "scale": 0.8
+    },
+    {
+      "shape": "cloud",
+      "mood": "blue",
+      "hold": 8
+    },
+    {
+      "shape": "plane",
+      "transition": "spiral",
+      "mood": "blue",
+      "scale": 0.85
+    },
+    {
+      "shape": "flake",
+      "transition": "tiles",
+      "mood": "blue",
+      "scale": 0.85
+    },
+    {
+      "shape": "cheers",
+      "transition": "sweep",
+      "mood": "fire",
+      "scale": 0.9
+    },
+    {
+      "shape": "heart",
+      "transition": "burst",
+      "mood": "fire",
+      "scale": 0.8
+    },
+    {
+      "shape": "ornament",
+      "transition": "grow",
+      "mood": "fire"
+    },
+    {
+      "shape": "house",
+      "transition": "rain",
+      "mood": "blue"
+    },
+    {
+      "shape": "hopper",
+      "transition": "sweep",
+      "mood": "blue"
+    },
+    {
+      "shape": "cloud",
+      "mood": "fog",
+      "hold": 8
+    }
+  ],
+  "palettes": {},
+  "sound": true
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: LicenseRef-MITNC-1.1 -->
+<!-- Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dust to Dawn · 工作台</title>
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+<aside class="pane">
+  <section>
+    <h2>图片</h2>
+    <label class="drop" id="drop"><input type="file" id="file" accept="image/*" hidden><span id="dropTxt">选图片或拖进来</span><img id="thumb" alt=""></label>
+    <div class="seg" id="mode" role="radiogroup" aria-label="取形方式">
+      <button data-v="auto" aria-pressed="true">自动</button><button data-v="clean">干净图</button><button data-v="photo">照片抠图</button>
+    </div>
+    <div class="seg" id="fill" role="radiogroup" aria-label="填充">
+      <button data-v="silhouette" aria-pressed="true">剪影</button><button data-v="photo">原色</button>
+    </div>
+    <label class="row" data-for="clean">阈值 <input type="range" id="threshold" min="8" max="160" value="48"><output id="thresholdV">48</output></label>
+    <label class="row">加粗 <input type="range" id="thicken" min="0" max="12" value="0"><output id="thickenV">0</output></label>
+    <label class="row chk"><input type="checkbox" id="holes"> 填满空洞</label>
+    <label class="row chk" data-for="clean"><input type="checkbox" id="invert"> 反色</label>
+    <p class="note" id="note" role="status"></p>
+    <div class="btns"><button id="dlPng" disabled>下载 PNG</button><button id="dlSvg" disabled>下载 SVG</button></div>
+  </section>
+  <section data-online>
+    <h2>加进倒计时</h2>
+    <label class="row">名字 <input type="text" id="name" maxlength="40" placeholder="lighthouse"></label>
+    <label class="row">过渡 <select id="transition"></select></label>
+    <button class="primary" id="add" disabled>加进去</button>
+  </section>
+  <section>
+    <h2>图案</h2>
+    <ul class="shapes" id="shapes"></ul>
+  </section>
+  <section data-online>
+    <h2>零点</h2>
+    <div id="targets"></div>
+    <div class="btns"><button id="addTarget">＋</button></div>
+    <label class="row">结尾文字 <input type="text" id="finale" maxlength="12"></label>
+    <button id="saveCfg">保存</button>
+  </section>
+  <section data-online>
+    <h2>导出</h2>
+    <div class="btns"><button class="primary" id="build">打包成 HTML</button><a id="preview" href="preview/" target="_blank" rel="noopener">完整预览</a></div>
+    <p class="note" id="buildNote"></p>
+  </section>
+</aside>
+<main class="stage"><canvas id="cv"></canvas></main>
+<script src="js/shapes.js"></script>
+<script src="js/field2.js"></script>
+<script src="vendor/imagetracer_v1.2.6.js"></script>
+<script src="js/trace.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>

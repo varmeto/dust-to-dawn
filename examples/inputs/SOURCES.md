@@ -1,0 +1,2 @@
+- `ornament.png`, `house-lineart.png`：本项目用 Pillow 画的测试图。
+- `grace-hopper.jpg`：Grace Hopper 1984 年官方肖像，美国海军摄影师 James S. Davis 拍摄，公有领域（美国联邦政府职务作品）。出处 Wikimedia Commons `File:Grace_Hopper.jpg`；文件取自 matplotlib 自带的示例数据，文件内注释写着同一出处。
